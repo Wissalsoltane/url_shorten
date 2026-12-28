@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Environment/config
+.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Test/coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+Thums.db
+
+# Uvicorn / logs
+*.log
