@@ -21,7 +21,7 @@ A simple REST API built with **Python and FastAPI** that converts long URLs into
 - **SQLAlchemy** – Database management
 - **SQLite** – Database
 - **Pydantic** – Data validation
-- **Pytest** – Automated testing
+
 
 ## Installation
 
